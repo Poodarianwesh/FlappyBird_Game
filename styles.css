@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f1f1f1;
+}
+
+#game-container {
+  position: relative;
+  width: fit-content;
+  margin: 50px auto;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+canvas {
+  display: block;
+  margin: 0 auto;
+
+  /* Simple Flappy Bird style background */
+  background: linear-gradient(
+    to bottom,
+    #70c5ce 0%,    /* sky blue */
+    #a0e9ff 60%,   /* lighter sky */
+    #ded895 60%,   /* ground start */
+    #ded895 100%   /* ground */
+  );
+
+  /* Remove this if you had any image before */
+  /* background-image: url('bg.jpg'); */
+  background-size: cover;
+  background-position: center;
+}
+
+
+#instructions {
+  text-align: center;
+  margin-top: 20px;
+}
+
+h1 {
+  text-align: center;
+}
